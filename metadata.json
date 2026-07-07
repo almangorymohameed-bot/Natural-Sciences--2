@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Remix Remix العلوم تفاعلي - الثاني متوسط السوداني",
+  "description": "منصة تفاعلية ممتعة ومبسطة لتعليم مادة العلوم الطبيعية للصف الثاني متوسط حسب المنهج السوداني الجديد، تتضمن تجارب افتراضية واختبارات قصيرة وشروحات مصورة لجميع الوحدات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
