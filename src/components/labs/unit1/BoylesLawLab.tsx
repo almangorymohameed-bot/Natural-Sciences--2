@@ -15,7 +15,7 @@ export const SecretBoxLab: React.FC<SecretBoxLabProps> = ({ onComplete }) => {
   // سجل مخطط الملاحظات والاستدلال كراسة العلوم ص ٨
   const [observationLog, setObservationLog] = useState<Array<{ type: string; weight: string; sound: string; inference: string }>>([]);
 
-  // تحديث الخصائص الفيزيائية بناءً على نوع الصندوق المختار في كتاب بخت الرضا ص 7
+  // تحديث الخصائص الفيزيائية بناءً على نوع الصندوق المختار في كتاب نقلة للمناهج الالكترونية ص 7
   useEffect(() => {
     if (boxType === 'box1') {
       setWeight(300); // كتلة الصندوق الأول 300 جم (ص 7)
@@ -216,7 +216,7 @@ export const SecretBoxLab: React.FC<SecretBoxLabProps> = ({ onComplete }) => {
             )}
           </div>
 
-          {/* نص التأصيل والتعليق العلمي الصوتي المأخوذ من متن كتاب بخت الرضا */}
+          {/* نص التأصيل والتعليق العلمي الصوتي المأخوذ من متن كتاب نقلة للمناهج الالكترونية */}
           <div className="w-full bg-[#111610] p-3 rounded-xl border border-[#4A6741]/10 text-center text-xs shadow-md font-semibold text-amber-300 leading-normal">
             {boxType === 'box1' ? (
               "💡 ملاحظة ص ٤: عند هز الصندوق المجهول، قادتنا حاسة السمع لاستنتاج أن المادة بالداخل خفيفة وليست مثبتة، وتتحرك ككتلة صلبة واحدة تصطدم بالجوانب."

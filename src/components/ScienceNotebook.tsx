@@ -457,7 +457,7 @@ export const ScienceNotebook: React.FC<ScienceNotebookProps> = ({ onBack }) => {
                   {/* Bakht er-Ruda Emblem Mockup */}
                   <div className="flex flex-col items-center select-none pt-4">
                     <span className="text-[10px] text-amber-300/75 font-black uppercase tracking-wider">جمهورية السودان • وزارة التربية والتعليم</span>
-                    <span className="text-[11px] text-amber-200/90 font-extrabold mt-0.5">معهد التربية بخت الرضا التفاعلي</span>
+                    <span className="text-[11px] text-amber-200/90 font-extrabold mt-0.5">معهد التربية نقلة للمناهج الالكترونية التفاعلي</span>
                     <div className="w-8 h-0.5 bg-gradient-to-r from-transparent via-amber-400 to-transparent my-2" />
                   </div>
 
@@ -476,7 +476,7 @@ export const ScienceNotebook: React.FC<ScienceNotebookProps> = ({ onBack }) => {
 
                   {/* Cover Footer */}
                   <div className="pb-4 select-none">
-                    <span className="text-amber-200/80 text-[10px] font-bold block mb-1">تأليف المنهج المقرّر ببخت الرضا</span>
+                    <span className="text-amber-200/80 text-[10px] font-bold block mb-1">تأليف المنهج المقرّر بنقلة للمناهج الالكترونية</span>
                     <div className="inline-flex items-center gap-1 bg-white/10 hover:bg-white/15 text-white text-xs px-4 py-2.5 rounded-full font-black shadow-sm transition group-hover:scale-105 active:scale-95">
                       <span>📖 انقر لفتح المفكرة الاستقصائية</span>
                     </div>
@@ -572,7 +572,7 @@ export const ScienceNotebook: React.FC<ScienceNotebookProps> = ({ onBack }) => {
 
                         {/* Page Footer */}
                         <div className="border-t border-stone-200/60 pt-4 mt-4 flex items-center justify-between text-[10px] text-stone-500 font-bold select-none z-10">
-                          <span>دفتر العلوم مدرسة بخت الرضا</span>
+                          <span>دفتر العلوم مدرسة نقلة للمناهج الالكترونية</span>
                           <span className="font-mono">صفحة {activeSlideIndex + 1}</span>
                         </div>
                       </div>
@@ -623,7 +623,7 @@ export const ScienceNotebook: React.FC<ScienceNotebookProps> = ({ onBack }) => {
 
           {/* Quick instructions */}
           <div className="hidden sm:block">
-            <span>تأليف معهد التربية ببخت الرضا © 2026</span>
+            <span>تأليف معهد التربية بنقلة للمناهج الالكترونية © 2026</span>
           </div>
         </div>
       </div>
@@ -642,7 +642,7 @@ export const ScienceNotebook: React.FC<ScienceNotebookProps> = ({ onBack }) => {
           <div>
             <h2 className="text-2xl font-black text-natural-green">مذكرة </h2>
             <p className="text-xs text-natural-muted mt-1 leading-relaxed">
-              دفتر العلوم التفاعلي المستند بالكامل إلى كتيبات وأوراق بخت الرضا لمساعدة الطالب السوداني على ترسيخ الفكر الاستقصائي البصري.
+              دفتر العلوم التفاعلي المستند بالكامل إلى كتيبات وأوراق نقلة للمناهج الالكترونية لمساعدة الطالب السوداني على ترسيخ الفكر الاستقصائي البصري.
             </p>
           </div>
         </div>

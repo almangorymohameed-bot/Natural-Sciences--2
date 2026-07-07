@@ -423,7 +423,7 @@ export const SugarDissolutionLab: React.FC<SugarDissolutionLabProps> = ({ onComp
             </div>
           </div>
 
-          {/* نص التحليل والتعليق العلمي والفيزيائي المستخلص نصاً من كتاب بخت الرضا */}
+          {/* نص التحليل والتعليق العلمي والفيزيائي المستخلص نصاً من كتاب نقلة للمناهج الالكترونية */}
           <div className="w-full bg-[#111610] p-2.5 rounded-xl border border-[#4A6741]/10 text-center text-xs shadow-md font-semibold text-amber-300 leading-normal">
             {!isMeasuring && dissolvedPercentage === 0 ? (
               "💡 التوجيه المخبري: حدد شكل المذاب (المكعب أو المسحوق) والحرارة وسرعة محرك التحريك، ثم اضغط تشغيل لمراقبة آلية تصادم الجزيئات."

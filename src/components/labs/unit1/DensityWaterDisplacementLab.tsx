@@ -385,7 +385,7 @@ export const DensityWaterDisplacementLab: React.FC<DensityWaterDisplacementLabPr
             </div>
           </div>
 
-          {/* نص التفسير والتحليل العلمي المنهجي العميق المأخوذ من متن كتاب بخت الرضا */}
+          {/* نص التفسير والتحليل العلمي المنهجي العميق المأخوذ من متن كتاب نقلة للمناهج الالكترونية */}
           <div className="w-full bg-[#111610] p-3 rounded-xl border border-[#4A6741]/10 text-center text-xs shadow-md font-semibold text-amber-300 leading-normal">
             {step < 4 ? (
               "💡 توجيه الملاحظة ص ١٤: قياس الكثافة يتطلب معرفة كتلة الجسم أولاً بالميزان، ثم غمره بالمخبر لمشاهدة صعود سطح الماء وتحديد حجم الجسم المساوٍ لتيار السائل المزاح."

@@ -182,7 +182,7 @@ export const OhmsLawLab: React.FC<OhmsLawLabProps> = ({ onComplete }) => {
             <span className="absolute right-[44px] top-1/2 -translate-y-1/2 text-[8px] font-bold bg-[#0D110C] px-1 rounded border border-[#4A6741]/20 text-sky-400 font-mono">المقاومة {resistorValue}Ω</span>
           </div>
 
-          {/* نص المقارنة الفلسفية العميقة المستخلص والمطابق تماماً لكتاب بخت الرضا */}
+          {/* نص المقارنة الفلسفية العميقة المستخلص والمطابق تماماً لكتاب نقلة للمناهج الالكترونية */}
           <div className="w-full bg-[#111610] p-4 rounded-xl border border-[#4A6741]/10 text-xs shadow-md font-semibold text-justify leading-relaxed">
             <h5 className="text-amber-400 font-bold mb-1 flex items-center gap-1 justify-end">📋 التفسير والتحليل العلمي المنهجي:</h5>
             <p className="text-slate-300">

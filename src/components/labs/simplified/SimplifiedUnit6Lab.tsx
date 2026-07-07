@@ -71,7 +71,7 @@ export const SimplifiedUnit6Lab: React.FC<SimplifiedLabProps> = ({ lessonIndex, 
 
             {/* التعريف العلمي والفيزيائي للعمليات الثلاثة ص ١١١ */}
             <div className="bg-[#0F140E] p-3 rounded-xl border border-[#4A6741]/10 text-[11px] text-slate-400 leading-relaxed space-y-2">
-              <div className="font-black text-emerald-400 border-b border-emerald-950 pb-1 flex items-center gap-1">📌 العمليات الهيدرولوجية المقررة (بخت الرضا):</div>
+              <div className="font-black text-emerald-400 border-b border-emerald-950 pb-1 flex items-center gap-1">📌 العمليات الهيدرولوجية المقررة (نقلة للمناهج الالكترونية):</div>
               <div>١. <strong className="text-amber-400">التبخر الفعلي (ص ١١١):</strong> طاقة الشمس تحول المياه الجارية بالمحيط والبحيرات لغاز بخار ماء خفيف يصعد رأسياً في الفضاء.</div>
               <div>٢. <strong className="text-sky-400">التكثف السحابي (ص ١١١):</strong> يبرد البخار في طبقات الجو العليا ويتحول لقطرات سائلة دقيقة تتجمع لتصنع الغيوم الكثيفة.</div>
               <div>٣. <strong className="text-indigo-400">الهطول أو المطر (ص ١١٢):</strong> عندما تثقل الغيوم، تنزل الأمطار بفعل الجاذبية لتعود المية للبحار وتكتمل الدورة الطبيعية.</div>

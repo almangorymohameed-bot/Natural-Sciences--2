@@ -853,7 +853,7 @@ export const WorksheetGenerator: React.FC<WorksheetGeneratorProps> = ({ units, f
                 مولّد أوراق العمل والامتحانات الذكي
               </h2>
               <p className="text-xs text-natural-muted mt-0.5">
-                صمم أوراق عمل امتحانية مطابقة لـ A4 تفاعلياً، قابلة للحل الذاتي المباشر أو الطباعة بخت الرضا.
+                صمم أوراق عمل امتحانية مطابقة لـ A4 تفاعلياً، قابلة للحل الذاتي المباشر أو الطباعة بنقلة للمناهج الالكترونية.
               </p>
             </div>
           </div>
@@ -1155,7 +1155,7 @@ export const WorksheetGenerator: React.FC<WorksheetGeneratorProps> = ({ units, f
                     <div className="text-right space-y-1">
                       <p>جمهورية السودان</p>
                       <p>وزارة التربية والتعليم الاتحادية</p>
-                      <p>المركز القومي للمناهج (بخت الرضا)</p>
+                      <p>المركز القومي للمناهج (نقلة للمناهج الالكترونية)</p>
                     </div>
                     <div className="flex flex-col items-center">
                       <div className="h-11 w-11 rounded-full border border-slate-400 bg-slate-50 flex items-center justify-center text-lg shadow-xs select-none mb-1">
@@ -1584,7 +1584,7 @@ export const WorksheetGenerator: React.FC<WorksheetGeneratorProps> = ({ units, f
 
                 {/* Footer seal lines for signature on real printed papers */}
                 <div className="border-t border-slate-300 pt-3 mt-3 flex justify-between text-[9px] text-slate-400 select-none">
-                  <p>تم سحب هذه الورقة آلياً عبر منصة المناهج الإلكترونية بخت الرضا السودانية</p>
+                  <p>تم سحب هذه الورقة آلياً عبر منصة نقلة للمناهج الالكترونية السودانية</p>
                   <p>توقيع معلم المادة: .......................................</p>
                 </div>
 

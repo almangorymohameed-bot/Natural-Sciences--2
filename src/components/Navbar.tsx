@@ -45,7 +45,7 @@ export const Navbar: React.FC<NavbarProps> = ({ progress, onReset, onChangeName,
   };
 
   const badgeIcons = [
-    { id: 1, label: "مستكشف بخت الرضا", icon: "🔬", color: "bg-natural-green-light text-natural-green border-natural-green" },
+    { id: 1, label: "مستكشف نقلة للمناهج الالكترونية", icon: "🔬", color: "bg-natural-green-light text-natural-green border-natural-green" },
     { id: 2, label: "ميكانيكي متميز", icon: "⚙️", color: "bg-natural-yellow text-natural-brown border-natural-brown" },
     { id: 3, label: "كيميائي عبقري", icon: "⚛️", color: "bg-natural-green-pale text-natural-text border-natural-muted" },
     { id: 4, label: "عالم أحياء", icon: "🦁", color: "bg-natural-green-light text-natural-green border-natural-muted" },

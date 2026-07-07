@@ -6,7 +6,7 @@ export const curriculumData: Unit[] = [
     title: "الوحدة الأولى: طبيعة العلم",
     icon: "GraduationCap",
     color: "from-blue-500 to-indigo-600",
-    badgeName: "وسام مستكشف بخت الرضا",
+    badgeName: "وسام مستكشف نقلة للمناهج الالكترونية",
     badgeIcon: "🔬",
     experimentTitle: "تأثير الجاذبية على تسريع الأجسام",
     lessons: [

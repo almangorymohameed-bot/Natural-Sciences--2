@@ -229,7 +229,7 @@ export const SolarCellEfficiencyLab: React.FC<SolarCellEfficiencyLabProps> = ({ 
             </span>
           </div>
 
-          {/* نص التحليل والتعليق الصوتي المنهجي الدقيق المستخلص من كتاب بخت الرضا */}
+          {/* نص التحليل والتعليق الصوتي المنهجي الدقيق المستخلص من كتاب نقلة للمناهج الالكترونية */}
           <div className="w-full bg-[#111610] p-3 rounded-xl border border-[#4A6741]/10 text-center text-xs shadow-md font-semibold text-amber-300 leading-normal">
             <p>
               {angle === 90 ? (

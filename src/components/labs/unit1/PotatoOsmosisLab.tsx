@@ -264,7 +264,7 @@ export const PotatoOsmosisLab: React.FC<PotatoOsmosisLabProps> = ({ onComplete }
 
           </div>
 
-          {/* نص التحليل والتعليق العلمي والفيزيائي المستخلص نصاً من كتاب بخت الرضا */}
+          {/* نص التحليل والتعليق العلمي والفيزيائي المستخلص نصاً من كتاب نقلة للمناهج الالكترونية */}
           <div className="w-full bg-[#111610] p-2.5 rounded-xl border border-[#4A6741]/10 text-center text-xs shadow-md font-semibold text-amber-300 leading-normal">
             {status < 'complete' ? (
               "💡 التوجيه المخبري: اختر الملوحة المطلوبة واضغط غمر؛ المياه تتحرك دائماً عبر الغشاء من الوسط الأقل تركيزاً للأعلى تركيزاً للأملاح."

@@ -171,7 +171,7 @@ export const NotebookSlideRenderer: React.FC<NotebookSlideRendererProps> = ({ un
                 <div className="mt-2 text-right">
                   <span className="text-[10px] font-black text-emerald-800 block mb-0.5">📌 رسم توضيحي: مختبر التقصي العلمي</span>
                   <p className="text-[9px] text-gray-500 font-bold leading-relaxed">
-                    من كتيبات بخت الرضا: يمثل الخطوات المنظمة التي يتخذها العلماء لاستجواب الطبيعة والتوصل لقوانينها المبرهنة.
+                    من كتيبات نقلة للمناهج الالكترونية: يمثل الخطوات المنظمة التي يتخذها العلماء لاستجواب الطبيعة والتوصل لقوانينها المبرهنة.
                   </p>
                 </div>
               </div>
@@ -198,7 +198,7 @@ export const NotebookSlideRenderer: React.FC<NotebookSlideRendererProps> = ({ un
                     <text x="50" y="70" fill="#FFFFFF" fontSize="10" fontWeight="bold" textAnchor="middle">صندوق مغلق</text>
                   </svg>
                 </div>
-                <span className="text-[11px] font-black text-gray-800 text-center">أحجية الصندوق الغامض بخت الرضا</span>
+                <span className="text-[11px] font-black text-gray-800 text-center">أحجية الصندوق الغامض نقلة للمناهج الالكترونية</span>
               </div>
               <div className="space-y-2">
                 <div className="bg-amber-50 border border-amber-200 p-3 rounded-xl">
@@ -420,7 +420,7 @@ export const NotebookSlideRenderer: React.FC<NotebookSlideRendererProps> = ({ un
                 <div className="mt-2 text-right">
                   <span className="text-[10px] font-black text-amber-800 block mb-0.5">⚙️ التوضيح الواقعي للأدوات</span>
                   <p className="text-[9px] text-gray-500 font-bold leading-relaxed">
-                    من كتيبات بخت الرضا: يجسد البكرة والرافعة والمستوى المائل لمضاعفة الفوائد الميكانيكية للآلات.
+                    من كتيبات نقلة للمناهج الالكترونية: يجسد البكرة والرافعة والمستوى المائل لمضاعفة الفوائد الميكانيكية للآلات.
                   </p>
                 </div>
               </div>
@@ -646,7 +646,7 @@ export const NotebookSlideRenderer: React.FC<NotebookSlideRendererProps> = ({ un
                   <div>
                     <span className="text-[10px] font-black text-indigo-800 block mb-0.5">🔬 الرسم الذري للمنهج الأصلي</span>
                     <p className="text-[9px] text-gray-500 font-bold leading-relaxed">
-                      صورة البنية الذرية والمدارات الدائرية الثابتة لنيلز بوهر كما تظهر في كتب الكيمياء بخت الرضا.
+                      صورة البنية الذرية والمدارات الدائرية الثابتة لنيلز بوهر كما تظهر في كتب الكيمياء نقلة للمناهج الالكترونية.
                     </p>
                   </div>
                 </div>
@@ -668,7 +668,7 @@ export const NotebookSlideRenderer: React.FC<NotebookSlideRendererProps> = ({ un
                   <span className="absolute bottom-2 left-3 text-indigo-700 font-black text-sm">11</span>
                   <span className="text-[10px] text-gray-600 font-bold mt-1">صوديوم (Sodium)</span>
                 </div>
-                <span className="text-[10px] font-black text-gray-700 mt-2">شفرة الرمز الكيميائي بخت الرضا</span>
+                <span className="text-[10px] font-black text-gray-700 mt-2">شفرة الرمز الكيميائي نقلة للمناهج الالكترونية</span>
               </div>
               <div className="space-y-2 text-xs font-bold text-gray-700">
                 <div className="bg-[#FAF9F5] p-3 rounded-xl border border-gray-200">
@@ -792,7 +792,7 @@ export const NotebookSlideRenderer: React.FC<NotebookSlideRendererProps> = ({ un
                   <path d="M 68 45 Q 120 42, 170 45" stroke="#1D4ED8" strokeWidth="1.5" strokeDasharray="3 3" fill="none" />
                   <text x="120" y="55" fill="#1D4ED8" fontSize="6" fontWeight="bold">الخط الجانبي الحسي 🔍</text>
                 </svg>
-                <span className="text-[10px] font-black text-blue-900 mt-2">تشريح سمكة البلطي ومقومات التكيف المائي بخت الرضا</span>
+                <span className="text-[10px] font-black text-blue-900 mt-2">تشريح سمكة البلطي ومقومات التكيف المائي نقلة للمناهج الالكترونية</span>
               </div>
               <div className="space-y-2 text-[10px] font-bold text-gray-700">
                 <div className="bg-blue-50 border border-blue-200 p-2.5 rounded-xl">
@@ -834,7 +834,7 @@ export const NotebookSlideRenderer: React.FC<NotebookSlideRendererProps> = ({ un
                   <ellipse cx="87" cy="50" rx="4" ry="2.5" fill="#93C5FD" opacity="0.8" />
                   <text x="80" y="66" fill="#1D4ED8" fontSize="6" fontWeight="bold" textAnchor="middle">تسعة أكياس هوائية ممتدة</text>
                 </svg>
-                <span className="text-[10px] font-black text-blue-900 mt-2">أعاجيب التكيف الهوائي للحمام الجبلي بخت الرضا</span>
+                <span className="text-[10px] font-black text-blue-900 mt-2">أعاجيب التكيف الهوائي للحمام الجبلي نقلة للمناهج الالكترونية</span>
               </div>
               <div className="space-y-2 text-[10px] font-bold text-gray-700">
                 <div className="bg-blue-50 border border-blue-200 p-2.5 rounded-xl">
@@ -1144,7 +1144,7 @@ export const NotebookSlideRenderer: React.FC<NotebookSlideRendererProps> = ({ un
                   
                   <text x="80" y="55" fill="#78350F" fontSize="6.5" fontWeight="black">العقد الجذرية 🔴</text>
                 </svg>
-                <span className="text-[10px] font-black text-teal-900 mt-2">علاقة المنفعة المتبادلة والتعايش البكتيري بخت الرضا</span>
+                <span className="text-[10px] font-black text-teal-900 mt-2">علاقة المنفعة المتبادلة والتعايش البكتيري نقلة للمناهج الالكترونية</span>
               </div>
               <div className="space-y-2 text-[10px] font-bold text-gray-700">
                 <div className="bg-teal-50 border border-teal-200 p-2.5 rounded-xl">

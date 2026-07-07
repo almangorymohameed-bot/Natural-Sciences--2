@@ -364,7 +364,7 @@ export const Quizzes: React.FC<QuizzesProps> = ({ unit, onBack, onSaveScore }) =
                   {(normalizeArabic(selectedAnswer || '') === normalizeArabic(currentQuestion.correctAnswer) || selectedAnswer?.trim() === currentQuestion.correctAnswer.trim()) ? (
                     <>
                       <Check className="h-5 w-5 text-emerald-600 shrink-0" />
-                      <span>إجابة صحيحة وممتازة! أحسنت يا بطل. 🌟</span>
+                      <span>إجابة صحيحة وممتازة! أحسنت. 🌟</span>
                     </>
                   ) : (
                     <>
@@ -425,7 +425,7 @@ export const Quizzes: React.FC<QuizzesProps> = ({ unit, onBack, onSaveScore }) =
           /* Quiz Complete / Results Screen */
           <div className="text-center py-6">
             <span className="text-5xl block mb-4">🏆</span>
-            <h4 className="text-2xl font-black text-natural-text mb-2">أحسنت يا بطل العلوم!</h4>
+            <h4 className="text-2xl font-black text-natural-text mb-2">أحسنت في اختبار العلوم!</h4>
             <p className="text-xs text-natural-muted mb-8">لقد أكملت اختبار {unit.title} بنجاح.</p>
 
             {/* Score circle */}
@@ -447,7 +447,7 @@ export const Quizzes: React.FC<QuizzesProps> = ({ unit, onBack, onSaveScore }) =
               ) : score >= questions.length / 2 ? (
                 <span className="text-natural-green font-bold text-sm block mb-1">👍 ممتاز جداً، تفوق ملموس!</span>
               ) : (
-                <span className="text-natural-brown font-bold text-sm block mb-1">💪 لا تيأس يا بطل المستقبل!</span>
+                <span className="text-natural-brown font-bold text-sm block mb-1">💪 لا تيأس، ثابر وواصل الاجتهاد!</span>
               )}
 
               {score === questions.length && "لقد فزت بالدرجة الكاملة بامتياز منقطع النظير! وحصلت بجدارة على الوسام الأكاديمي الرفيع لهذه الوحدة مضافاً لملفك الشخصي!"}

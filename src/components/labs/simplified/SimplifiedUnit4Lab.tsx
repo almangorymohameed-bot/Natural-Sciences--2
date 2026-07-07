@@ -241,7 +241,7 @@ export const SimplifiedUnit4Lab: React.FC<SimplifiedLabProps> = ({ lessonIndex, 
 
           {/* مخرجات تشريحية دقيقة مأخوذة نصاً من صفحات المنهج السوداني */}
           <div className="p-2.5 bg-[#1A1F19] rounded-lg border border-[#4A6741]/30 text-right w-full shadow">
-            <span className="text-[10px] text-emerald-400 font-bold block mb-1">🧬 صياغة الصفات والتشريح الخارجي (بخت الرضا):</span>
+            <span className="text-[10px] text-emerald-400 font-bold block mb-1">🧬 صياغة الصفات والتشريح الخارجي (نقلة للمناهج الالكترونية):</span>
             <p className="text-xs text-slate-300 leading-normal">{activeVertebrate.anatomyDetail}</p>
           </div>
 

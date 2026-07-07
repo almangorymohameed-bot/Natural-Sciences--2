@@ -143,7 +143,7 @@ export const SimplifiedUnit2Lab: React.FC<SimplifiedLabProps> = ({ lessonIndex, 
 
           </div>
 
-          {/* معادلة الشغل الرسمية بخت الرضا ص ٢٢ */}
+          {/* معادلة الشغل الرسمية نقلة للمناهج الالكترونية ص ٢٢ */}
           <div className="bg-[#121612] p-3 rounded-lg border border-[#4A6741]/20 text-center">
             <span className="text-[10px] text-emerald-300 font-mono block">الصيغة الرياضية المعتمدة ص ٢٢:</span>
             <span className="text-xs font-bold text-amber-300 font-mono">الشغل (ش) = القوة (ق) × المسافة (ف)</span>

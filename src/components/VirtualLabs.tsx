@@ -231,7 +231,7 @@ export const VirtualLabs: React.FC<VirtualLabsProps> = ({ unit, onBack, onComple
             </div>
             <div className="flex items-center gap-3">
               <span className="bg-natural-green-light/10 border border-natural-green-light/20 text-[#E9EDC9] px-3 py-1 rounded-full font-mono text-[10px] font-bold">
-                منهج جمهورية السودان - بخت الرضا
+                منهج جمهورية السودان - نقلة للمناهج الالكترونية
               </span>
               <button
                 onClick={() => setIsFullScreen(!isFullScreen)}
@@ -303,7 +303,7 @@ export const VirtualLabManager: React.FC<VirtualLabManagerProps> = ({ unitId, le
           ========================================================================= */}
       <div className="mt-5 pt-4 border-t border-[#4A6741]/30 flex flex-col sm:flex-row justify-between items-center gap-4">
         <div className="text-right">
-          <span className="text-[10px] text-slate-400 block">منصة بخت الرضا التفاعلية للعلوم</span>
+          <span className="text-[10px] text-slate-400 block">منصة نقلة للمناهج الالكترونية التفاعلية للعلوم</span>
           <span className="text-xs text-emerald-400 font-bold">
             تجربة الدرس {lessonIndex + 1} - معتمدة للمنهج الدراسي السوداني المتوسط
           </span>

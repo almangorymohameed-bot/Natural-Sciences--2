@@ -105,7 +105,7 @@ export const TeacherGuide: React.FC<TeacherGuideProps> = ({ onBack }) => {
           title: "٤. لغز الصندوق المغلق: الملاحظة والفرضية",
           goal: "التمييز الدقيق بين الملاحظة (رصد الحواس مباشرة) والفرضية (تفسير عقلي مقترح قابل للاختبار والتفنيد).",
           explanation: "أمسك علبة كرتونية مغلقة وبداخله قطعة نقود معدنية. هزه أمام الطلاب. اسألهم: ما الذي تسمعونه وتستشعرونه بوزن الصندوق؟ (هذه ملاحظة حية). ثم اسألهم: ماذا تتوقعون أن يكون بداخل الصندوق بناءً على الصوت؟ (هذه فرضية ذكية). وضح الفرق بين رصد الحواس وبناء العقل.",
-          activity: "تجربة 'الصندوق الغامض' المقررة بمنهج بخت الرضا. يستعمل الطلاب حواس السمع واللمس لوصف المحتويات وكتابة تقرير ملاحظة وفرضية تفصيلي محكم.",
+          activity: "تجربة 'الصندوق الغامض' المقررة بمنهج نقلة للمناهج الالكترونية. يستعمل الطلاب حواس السمع واللمس لوصف المحتويات وكتابة تقرير ملاحظة وفرضية تفصيلي محكم.",
           assessment: "عندما نقول 'أرى سحباً سوداء كثيفة في السماء' فهذه ملاحظة. ما هي الفرضية المناسبة التي يمكنك صياغتها بناءً عليها؟"
         },
         {
@@ -535,7 +535,7 @@ export const TeacherGuide: React.FC<TeacherGuideProps> = ({ onBack }) => {
       unitTitle: unit.title,
       badge: unit.badge,
       duration: plannerDuration,
-      styleLabel: plannerStyle === 'inquiry' ? "استقصائي نشط (بخت الرضا)" : plannerStyle === 'direct' ? "إلقاء وشرح مباشر مفصل" : "معمل تجريبي وتطبيق عملي",
+      styleLabel: plannerStyle === 'inquiry' ? "استقصائي نشط (نقلة للمناهج الالكترونية)" : plannerStyle === 'direct' ? "إلقاء وشرح مباشر مفصل" : "معمل تجريبي وتطبيق عملي",
       pedagogicalTip: unit.pedagogicalTip,
       steps: adjustedSteps,
       blackboardLayout: [
@@ -562,7 +562,7 @@ export const TeacherGuide: React.FC<TeacherGuideProps> = ({ onBack }) => {
             دليل المعلم لتيسير وتبسيط مادة العلوم الطبيعية
           </h2>
           <p className="text-sm text-natural-muted mt-1 leading-relaxed">
-            منصة تربوية مخصصة لمساعدة معلمي العلوم للمرحلة المتوسطة بالسودان في ترتيب تسلسل الأفكار، تحضير الحصص، وتطبيق استراتيجيات 'بخت الرضا' الحديثة.
+            منصة تربوية مخصصة لمساعدة معلمي العلوم للمرحلة المتوسطة بالسودان في ترتيب تسلسل الأفكار، تحضير الحصص، وتطبيق استراتيجيات 'نقلة للمناهج الالكترونية' الحديثة.
           </p>
         </div>
         
@@ -717,7 +717,7 @@ export const TeacherGuide: React.FC<TeacherGuideProps> = ({ onBack }) => {
               <div className="border border-natural-border rounded-2xl p-5 bg-natural-green-pale/40 space-y-2.5">
                 <h4 className="text-sm font-bold text-natural-green flex items-center gap-1.5">
                   <Lightbulb className="h-4 w-4 text-natural-green" />
-                  <span>نصيحة تربوية لتوجيه النقاش (بخت الرضا):</span>
+                  <span>نصيحة تربوية لتوجيه النقاش (نقلة للمناهج الالكترونية):</span>
                 </h4>
                 <p className="text-xs text-natural-muted leading-relaxed font-medium">
                   {activeUnitPlan.pedagogicalTip}

@@ -245,7 +245,7 @@ export const GravityFreeFallLab: React.FC<GravityFreeFallLabProps> = ({ onComple
             </div>
           </div>
 
-          {/* نص التعليق والتحليل العلمي المستخلص من كتاب بخت الرضا مباشرة */}
+          {/* نص التعليق والتحليل العلمي المستخلص من كتاب نقلة للمناهج الالكترونية مباشرة */}
           <div className="w-full bg-[#111610] p-2.5 rounded-xl border border-[#4A6741]/10 text-center text-xs shadow-md font-semibold text-amber-300 leading-normal">
             {environment === 'vacuum' ? (
               "💡 برهان ص ٢٤: في الفراغ التام، تسقط الريشة والكرة معاً بنفس السرعة والزمن؛ لأن الجاذبية تؤثر بالتساوي على جميع الأجسام عند انعدام مقاومة جزيئات الهواء."

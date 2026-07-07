@@ -339,7 +339,7 @@ export const UnknownSampleAnalysisLab: React.FC<UnknownSampleAnalysisLabProps> =
 
           </div>
 
-          {/* نص التفسير والتحليل العلمي المنهجي العميق المأخوذ من متن كتاب بخت الرضا */}
+          {/* نص التفسير والتحليل العلمي المنهجي العميق المأخوذ من متن كتاب نقلة للمناهج الالكترونية */}
           <div className="w-full bg-[#111610] p-2.5 rounded-xl border border-[#4A6741]/10 text-center text-xs shadow-md font-semibold text-amber-300 leading-normal">
             {currentTest === null ? (
               "💡 التوجيه المخبري ص ٨٢: يعتمد فهم نهر النيل كنظام حيوي وبيئي متكامل على تكامل وتداخل العلوم الثلاثة (علم الحياة، الكيمياء، وعلوم الأرض) معاً."
