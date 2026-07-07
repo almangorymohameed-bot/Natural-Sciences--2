@@ -498,7 +498,7 @@ export const curriculumData: Unit[] = [
         ],
         visualPrompt: "رسم يوضح العظام المجوفة للطيور والأكياس الهوائية التسعة المتصلة بالرئتين لتوليد أقصى طاقة.",
         diagramType: "vertebrates",
-        imageUrl: "/src/assets/images/scientific_method_lab_17833347817_placeholder.jpg"
+        imageUrl: "https://images.unsplash.com/photo-1452570053594-1b985d6ea890?auto=format&fit=crop&w=800&q=80"
       },
       {
         id: "4-6",
@@ -695,7 +695,7 @@ export const curriculumData: Unit[] = [
         ],
         visualPrompt: "مخطط دائري مغلق يوضح تدوير المواد بين التربة والهواء والكائنات الحية والمحللات.",
         diagramType: "water_cycle",
-        imageUrl: "/src/assets/images/ecology_cycles_178333409190_placeholder.jpg"
+        imageUrl: "/src/assets/images/ecology_cycles_1783335409190.jpg"
       },
       {
         id: "6-2",
@@ -710,7 +710,7 @@ export const curriculumData: Unit[] = [
         ],
         visualPrompt: "رسم تفصيلي يوضح التبخر والتكثف وتكون الغيوم وسقوط المطر وجريان النهر للبحار.",
         diagramType: "water_cycle",
-        imageUrl: "/src/assets/images/ecology_cycles_178333409190_placeholder.jpg"
+        imageUrl: "/src/assets/images/ecology_cycles_1783335409190.jpg"
       },
       {
         id: "6-3",

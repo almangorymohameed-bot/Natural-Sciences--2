@@ -15,7 +15,9 @@ import {
   FileText,
   ChevronDown,
   ChevronUp,
-  Star
+  Star,
+  Maximize2,
+  Minimize2
 } from 'lucide-react';
 import { notebookLmDataMap } from '../data/notebookLmData';
 
@@ -60,11 +62,37 @@ export const UnitLessons: React.FC<UnitLessonsProps> = ({
   const [diagramInteractiveCount, setDiagramInteractiveCount] = React.useState<number>(0);
 
   // Comfort Reading Mode states
-  const [isComfortMode, setIsComfortMode] = React.useState<boolean>(false);
+  const [isComfortMode, setIsComfortMode] = React.useState<boolean>(true);
   const [readingTheme, setReadingTheme] = React.useState<'cream' | 'sepia' | 'white' | 'dark'>('sepia');
   const [fontSize, setFontSize] = React.useState<'base' | 'lg' | 'xl' | '2xl' | '3xl'>('lg');
   const [showImagesInComfort, setShowImagesInComfort] = React.useState<boolean>(true);
   const [isDropdownOpen, setIsDropdownOpen] = React.useState<boolean>(false);
+
+  // Fullscreen state
+  const [isFullScreen, setIsFullScreen] = React.useState<boolean>(false);
+
+  // Listen for Escape key to exit full-screen
+  React.useEffect(() => {
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setIsFullScreen(false);
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, []);
+
+  // Lock body scroll in fullscreen mode to make it immersive
+  React.useEffect(() => {
+    if (isFullScreen) {
+      document.body.style.overflow = 'hidden';
+    } else {
+      document.body.style.overflow = '';
+    }
+    return () => {
+      document.body.style.overflow = '';
+    };
+  }, [isFullScreen]);
 
   // Reset companion and diagram states when lesson changes
   React.useEffect(() => {
@@ -1036,17 +1064,57 @@ export const UnitLessons: React.FC<UnitLessonsProps> = ({
   };
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 animate-fade-in" id="lessons-container">
+    <div className={`transition-all duration-300 animate-fade-in ${
+      isFullScreen 
+        ? isComfortMode 
+          ? readingTheme === 'dark'
+            ? 'fixed inset-0 bg-[#121415] z-50 overflow-y-auto p-4 sm:p-8 flex flex-col w-screen h-screen text-[#E8E6E3]'
+            : readingTheme === 'sepia'
+              ? 'fixed inset-0 bg-[#EFE5CD] z-50 overflow-y-auto p-4 sm:p-8 flex flex-col w-screen h-screen text-[#3E2723]'
+              : readingTheme === 'cream'
+                ? 'fixed inset-0 bg-[#FAF1E6] z-50 overflow-y-auto p-4 sm:p-8 flex flex-col w-screen h-screen text-[#2D241E]'
+                : 'fixed inset-0 bg-white z-50 overflow-y-auto p-4 sm:p-8 flex flex-col w-screen h-screen text-slate-900'
+          : 'fixed inset-0 bg-[#FAF9F5] z-50 overflow-y-auto p-4 sm:p-8 flex flex-col w-screen h-screen text-natural-text'
+        : 'max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8'
+    }`} id="lessons-container">
       {/* Header and Controls */}
       <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 mb-8">
-        <button
-          onClick={onBack}
-          className="flex items-center gap-1.5 text-natural-text hover:text-natural-green text-sm font-bold bg-white px-4 py-2 border border-natural-border rounded-2xl shadow-sm transition"
-          id="lessons-back-btn"
-        >
-          <ChevronLeft className="h-4 w-4 rotate-180" />
-          <span>العودة للرئيسية</span>
-        </button>
+        <div className="flex items-center gap-2 w-full sm:w-auto">
+          <button
+            onClick={onBack}
+            className={`flex items-center gap-1.5 text-sm font-bold px-4 py-2 border rounded-2xl shadow-sm transition ${
+              isFullScreen
+                ? 'bg-slate-900 border-slate-800 text-slate-300 hover:text-white hover:bg-slate-800'
+                : 'bg-white border-natural-border text-natural-text hover:text-natural-green'
+            }`}
+            id="lessons-back-btn"
+          >
+            <ChevronLeft className="h-4 w-4 rotate-180" />
+            <span>العودة للرئيسية</span>
+          </button>
+
+          <button
+            onClick={() => setIsFullScreen(!isFullScreen)}
+            className={`flex items-center gap-1.5 text-sm font-bold px-4 py-2 border rounded-2xl shadow-sm transition ${
+              isFullScreen
+                ? 'bg-emerald-950/80 border-emerald-500/40 text-emerald-400 hover:text-emerald-300 hover:bg-emerald-900'
+                : 'bg-white border-natural-border text-slate-700 hover:text-[#4A6741]'
+            }`}
+            title={isFullScreen ? 'تصغير الشاشة' : 'ملء الشاشة'}
+          >
+            {isFullScreen ? (
+              <>
+                <Minimize2 className="h-4 w-4" />
+                <span>تصغير الشاشة</span>
+              </>
+            ) : (
+              <>
+                <Maximize2 className="h-4 w-4" />
+                <span>ملء الشاشة</span>
+              </>
+            )}
+          </button>
+        </div>
 
         <div className="flex items-center gap-2">
           <button

@@ -1154,14 +1154,13 @@ export const WorksheetGenerator: React.FC<WorksheetGeneratorProps> = ({ units, f
                   <div className="grid grid-cols-3 items-center justify-between text-center leading-relaxed font-bold">
                     <div className="text-right space-y-1">
                       <p>جمهورية السودان</p>
-                      <p>وزارة التربية والتعليم الاتحادية</p>
-                      <p>المركز القومي للمناهج (نقلة للمناهج الالكترونية)</p>
+                      <p>نقلة للمناهج الإلكترونية</p>
                     </div>
                     <div className="flex flex-col items-center">
                       <div className="h-11 w-11 rounded-full border border-slate-400 bg-slate-50 flex items-center justify-center text-lg shadow-xs select-none mb-1">
                         🔬
                       </div>
-                      <p className="text-[10px] text-slate-500">مِنصة العُلوم الإِلكْترونية</p>
+                      <p className="text-[10px] text-slate-500"> منصة نقلة للمناهج الالكترونية</p>
                     </div>
                     <div className="text-left space-y-1">
                       <p>المادة: اختبار العلوم الطبيعية</p>

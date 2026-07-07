@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Unit } from '../types';
 import { ChevronLeft, Check, X, Award, RotateCcw, ArrowRight, Sparkles, Loader2 } from 'lucide-react';
+import { generate30Questions } from '../data/staticQuestionsBank';
 
 interface QuizzesProps {
   unit: Unit;
@@ -56,7 +57,7 @@ const findLessonLocation = (questionText: string, unit: Unit): string => {
 };
 
 export const Quizzes: React.FC<QuizzesProps> = ({ unit, onBack, onSaveScore }) => {
-  const [questions, setQuestions] = useState<any[]>(() => unit.quizzes);
+  const [questions, setQuestions] = useState<any[]>(() => generate30Questions(unit.id));
   const [currentIndex, setCurrentIndex] = useState(0);
   const [selectedAnswer, setSelectedAnswer] = useState<string | null>(null);
   const [isAnswered, setIsAnswered] = useState(false);
@@ -75,7 +76,7 @@ export const Quizzes: React.FC<QuizzesProps> = ({ unit, onBack, onSaveScore }) =
     } catch (e) {
       console.error(e);
     }
-    return unit.quizzes.map(q => q.question);
+    return [];
   });
 
   const currentQuestion = questions[currentIndex];
@@ -118,41 +119,17 @@ export const Quizzes: React.FC<QuizzesProps> = ({ unit, onBack, onSaveScore }) =
     setIsCompleted(false);
   };
 
-  // AI-powered Dynamic Question Generator (guarantees absolutely zero repetition)
-  const handleGenerateQuestions = async () => {
+  // دالة توليد محلية فائقة السرعة بدون استخدام الذكاء الاصطناعي (تنتج 30 سؤالاً عشوائياً مطابقاً للمقرر)
+  const handleGenerateQuestions = () => {
     setIsGenerating(true);
     setGenerationError('');
     try {
-      // Collect all seen/existing questions to prevent any repetition
-      const excluded = Array.from(new Set([
-        ...unit.quizzes.map(q => q.question),
-        ...seenQuestions,
-        ...questions.map(q => q.question)
-      ]));
-
-      const response = await fetch('/api/generate-questions', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json'
-        },
-        body: JSON.stringify({
-          unitId: unit.id,
-          unitTitle: unit.title,
-          lessons: unit.lessons,
-          excludedQuestions: excluded
-        })
-      });
-
-      if (!response.ok) {
-        throw new Error('تعذر على خادم الذكاء الاصطناعي توليد الأسئلة حالياً. يرجى إعادة المحاولة.');
-      }
-
-      const data = await response.json();
-      if (data && data.questions && data.questions.length > 0) {
-        setQuestions(data.questions);
+      const generated = generate30Questions(unit.id);
+      if (generated && generated.length > 0) {
+        setQuestions(generated);
         
-        // Save to seen questions log
-        const newQuestionTexts = data.questions.map((q: any) => q.question);
+        // حفظ الأسئلة المشاهدة
+        const newQuestionTexts = generated.map((q: any) => q.question);
         setSeenQuestions(prev => {
           const updated = Array.from(new Set([...prev, ...newQuestionTexts]));
           try {
@@ -163,18 +140,18 @@ export const Quizzes: React.FC<QuizzesProps> = ({ unit, onBack, onSaveScore }) =
           return updated;
         });
 
-        // Start the newly generated quiz round
+        // بدء الاختبار الجديد
         setCurrentIndex(0);
         setSelectedAnswer(null);
         setIsAnswered(false);
         setScore(0);
         setIsCompleted(false);
       } else {
-        throw new Error('لم يتم استلام أسئلة صالحة، يرجى المحاولة مرة أخرى.');
+        throw new Error('تعذر استخراج الأسئلة من بنك الأسئلة المدمج حالياً.');
       }
     } catch (err: any) {
       console.error(err);
-      setGenerationError(err.message || 'فشل توليد أسئلة جديدة بالذكاء الاصطناعي.');
+      setGenerationError(err.message || 'فشل توليد أسئلة جديدة.');
     } finally {
       setIsGenerating(false);
     }
@@ -198,19 +175,10 @@ export const Quizzes: React.FC<QuizzesProps> = ({ unit, onBack, onSaveScore }) =
             onClick={handleGenerateQuestions}
             disabled={isGenerating}
             className="flex items-center gap-1.5 text-xs font-bold text-white bg-natural-brown hover:bg-natural-brown/95 px-4 py-2 rounded-2xl shadow-sm transition disabled:opacity-75"
-            id="ai-generate-quiz-btn"
+            id="generate-quiz-btn"
           >
-            {isGenerating ? (
-              <>
-                <Loader2 className="h-4 w-4 animate-spin" />
-                <span>جاري صياغة اختبار فريد...</span>
-              </>
-            ) : (
-              <>
-                <Sparkles className="h-4 w-4" />
-                <span>توليد أسئلة ذكاء اصطناعي جديدة ✨</span>
-              </>
-            )}
+            <RotateCcw className="h-4 w-4" />
+            <span>توليد أسئلة جديدة بالدالة 🔄</span>
           </button>
 
           <span className="text-xs bg-natural-yellow text-natural-brown font-bold px-3 py-2 rounded-full select-none">
@@ -471,8 +439,8 @@ export const Quizzes: React.FC<QuizzesProps> = ({ unit, onBack, onSaveScore }) =
                 className="bg-natural-yellow hover:bg-natural-yellow/85 text-natural-brown font-bold py-3 px-6 rounded-2xl text-xs transition flex items-center justify-center gap-1 border border-natural-border/60"
                 id="quiz-generate-again-btn"
               >
-                <Sparkles className="h-4 w-4" />
-                <span>توليد اختبار ذكي جديد ✨</span>
+                <RotateCcw className="h-4 w-4" />
+                <span>توليد أسئلة جديدة بالدالة 🔄</span>
               </button>
               <button
                 onClick={onBack}
